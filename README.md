@@ -35,6 +35,20 @@ As a service (OpenAI-compatible chat endpoint):
 
 Then `POST http://localhost:8080/v1/chat/completions` with `{"messages": [{"role": "user", "content": "status of #7523 and #7981"}]}`.
 
+## Tracing (Future AGI)
+
+Calls are traced with the traceAI auto tracer: no tracing code in the agent. Traces land in the
+Future AGI project `pr-status-agent`. Keys come from Future AGI → Keys and are never committed.
+
+```powershell
+$env:FI_API_KEY = "<key>"; $env:FI_SECRET_KEY = "<secret>"; $env:FI_PROJECT_NAME = "pr-status-agent"
+.venv\Scripts\fi-instrument .venv\Scripts\python.exe agent.py "status of my open PRs (velalagan-pixel)"
+.venv\Scripts\fi-instrument .venv\Scripts\python.exe -m uvicorn server:app --port 8080
+```
+
+Give the venv's Python by path: a bare `python` after `fi-instrument` can pick a different Python
+that doesn't have the agent's packages. `fi-instrument doctor` shows what is traced.
+
 ## Settings
 
 | Variable | Default |

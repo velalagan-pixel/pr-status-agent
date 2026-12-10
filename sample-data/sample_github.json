@@ -1,0 +1,171 @@
+{
+  "pull_requests": [
+    {
+      "number": 9101,
+      "title": "feat: run timeline filters",
+      "author": "velalagan-pixel",
+      "state": "closed",
+      "merged": true,
+      "draft": false,
+      "mergeable_state": "clean",
+      "labels": [],
+      "auto_merge": false
+    },
+    {
+      "number": 9102,
+      "title": "fix: scenario picker overflow",
+      "author": "velalagan-pixel",
+      "state": "open",
+      "merged": false,
+      "draft": false,
+      "mergeable_state": "clean",
+      "labels": [
+        "ready"
+      ],
+      "auto_merge": true
+    },
+    {
+      "number": 9103,
+      "title": "feat: epochs empty state",
+      "author": "velalagan-pixel",
+      "state": "open",
+      "merged": false,
+      "draft": false,
+      "mergeable_state": "clean",
+      "labels": [],
+      "auto_merge": false
+    },
+    {
+      "number": 9104,
+      "title": "fix: env drawer spacing",
+      "author": "velalagan-pixel",
+      "state": "open",
+      "merged": false,
+      "draft": false,
+      "mergeable_state": "blocked",
+      "labels": [],
+      "auto_merge": false
+    },
+    {
+      "number": 9105,
+      "title": "feat: actors tab (design)",
+      "author": "velalagan-pixel",
+      "state": "open",
+      "merged": false,
+      "draft": true,
+      "mergeable_state": "draft",
+      "labels": [],
+      "auto_merge": false
+    },
+    {
+      "number": 9106,
+      "title": "fix: login redirect loop",
+      "author": "velalagan-pixel",
+      "state": "open",
+      "merged": false,
+      "draft": false,
+      "mergeable_state": "dirty",
+      "labels": [],
+      "auto_merge": false
+    },
+    {
+      "number": 9107,
+      "title": "feat: release email table",
+      "author": "velalagan-pixel",
+      "state": "open",
+      "merged": false,
+      "draft": false,
+      "mergeable_state": "blocked",
+      "labels": [],
+      "auto_merge": false
+    }
+  ],
+  "reviews": [
+    {
+      "pr": 9102,
+      "reviewer": "futureagi-devflow-approver",
+      "state": "APPROVED"
+    },
+    {
+      "pr": 9103,
+      "reviewer": "futureagi-devflow-approver",
+      "state": "APPROVED"
+    },
+    {
+      "pr": 9104,
+      "reviewer": "futureagi-devflow-approver",
+      "state": "APPROVED"
+    },
+    {
+      "pr": 9106,
+      "reviewer": "nikhil",
+      "state": "CHANGES_REQUESTED"
+    },
+    {
+      "pr": 9107,
+      "reviewer": "futureagi-devflow-approver",
+      "state": "DISMISSED"
+    }
+  ],
+  "check_runs": [
+    {
+      "pr": 9102,
+      "name": "frontend-build",
+      "conclusion": "success"
+    },
+    {
+      "pr": 9103,
+      "name": "frontend-build",
+      "conclusion": "success"
+    },
+    {
+      "pr": 9104,
+      "name": "frontend-build",
+      "conclusion": "success"
+    },
+    {
+      "pr": 9104,
+      "name": "e2e-smoke",
+      "conclusion": "failure"
+    },
+    {
+      "pr": 9106,
+      "name": "frontend-build",
+      "conclusion": "success"
+    },
+    {
+      "pr": 9107,
+      "name": "frontend-build",
+      "conclusion": "in_progress"
+    }
+  ],
+  "merge_trains": [
+    {
+      "number": 9200,
+      "title": "chore(train): land #9102 #9111",
+      "author": "app/futureagi-devflow-train",
+      "state": "open",
+      "carries": [
+        9102,
+        9111
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "pr": 9103,
+      "author": "futureagi-devflow-train",
+      "body": "Waiting for the next train (batch window 120 min)."
+    },
+    {
+      "pr": 9107,
+      "author": "futureagi-devflow-approver",
+      "body": "Approval dismissed: new commits pushed after review."
+    },
+    {
+      "pr": 9104,
+      "author": "futureagi-devflow-train",
+      "body": "Dropped from train #9190: required check e2e-smoke failed."
+    }
+  ]
+}
