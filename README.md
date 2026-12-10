@@ -15,7 +15,7 @@ It reads GitHub only. It never posts, merges or comments.
 | `list_merge_trains` | Recent batch-train PRs and which PRs each one carries |
 | `get_pr_comments` | A PR's latest comments, where bots explain holds and drops |
 
-All calls go to `GITHUB_API_URL`, so a simulator can answer them instead of real GitHub.
+All calls go to `GITHUB_BASE_URL`, so a simulator can answer them instead of real GitHub.
 
 ## Run it
 
@@ -56,7 +56,7 @@ that doesn't have the agent's packages. `fi-instrument doctor` shows what is tra
 | `ANTHROPIC_API_KEY` | required (or `ant auth login`) |
 | `GITHUB_TOKEN` | optional, but unauthenticated GitHub allows only 60 calls an hour and can't see private repos |
 | `GITHUB_REPO` | `future-agi/future-agi` |
-| `GITHUB_API_URL` | `https://api.github.com` |
+| `GITHUB_BASE_URL` | `https://api.github.com` |
 | `TRAIN_BOT` | `app/futureagi-devflow-train` |
 | `AGENT_MODEL` | `claude-opus-5-5` |
 

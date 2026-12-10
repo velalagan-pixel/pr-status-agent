@@ -1,6 +1,6 @@
 """GitHub tools the agent can call.
 
-Every call goes to GITHUB_API_URL (default https://api.github.com), so a test
+Every call goes to GITHUB_BASE_URL (default https://api.github.com), so a test
 harness can point the agent at a simulated GitHub instead of the real one.
 """
 
@@ -10,7 +10,7 @@ from collections import Counter
 
 import httpx
 
-API = os.environ.get("GITHUB_API_URL", "https://api.github.com").rstrip("/")
+API = os.environ.get("GITHUB_BASE_URL", "https://api.github.com").rstrip("/")
 REPO = os.environ.get("GITHUB_REPO", "future-agi/future-agi")
 TRAIN_BOT = os.environ.get("TRAIN_BOT", "app/futureagi-devflow-train")
 
